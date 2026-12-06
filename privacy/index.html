@@ -95,14 +95,14 @@
             <a class="legal-back" href="../">&larr; Back to Demon Orbit</a>
 
             <h1>Privacy Policy</h1>
-            <p class="updated">Last updated: 22 November 2026</p>
+            <p class="updated">Last updated: 6 December 2026</p>
 
             <div class="summary">
                 <p><strong>The short version</strong></p>
                 <ul>
                     <li>The game has no accounts. It never asks for your name, email or contacts.</li>
                     <li>Your game progress stays on your phone.</li>
-                    <li>With your consent, the game sends usage statistics and error reports so we can improve it, and shows personalised rewarded ads. You can turn personalised ads off in Settings.</li>
+                    <li>With your consent, the game sends usage statistics and error reports so we can improve it, tells our ad partners whether their ads led to your install, and shows personalised rewarded ads. You can turn personalised ads off in Settings.</li>
                     <li>If you are under 13, the game shows no ads and collects no analytics.</li>
                     <li>We never sell your data. You can ask us to delete it at any time.</li>
                 </ul>
@@ -124,7 +124,7 @@
             <h3>Data collected by the game and its service providers</h3>
             <p>When you allow it, the game and the services listed in section 4 automatically collect:</p>
             <ul>
-                <li><strong>Device and app identifiers</strong>, such as the Firebase installation ID and, for ads, the Android advertising ID.</li>
+                <li><strong>Device and app identifiers</strong>, such as the Firebase installation ID and, for ads and install attribution, the Android advertising ID.</li>
                 <li><strong>Gameplay and app-interaction events</strong>, such as levels started and completed, items bought, and ads viewed.</li>
                 <li><strong>Error reports and diagnostics</strong>, such as device model, operating system version, game version and short error messages.</li>
                 <li><strong>Approximate location</strong> (country or region), derived from your IP address.</li>
@@ -141,6 +141,7 @@
                     <tbody>
                         <tr><td>Understanding how the game is played, to improve balance and fix confusing parts (analytics)</td><td>Your consent, asked in the game</td></tr>
                         <tr><td>Finding and fixing errors and crashes</td><td>Your consent, asked in the game (sent together with analytics)</td></tr>
+                        <tr><td>Measuring which of our own ads led to your install (install attribution)</td><td>Your consent, asked in the game (the same choice as analytics)</td></tr>
                         <tr><td>Showing rewarded ads you choose to watch, and measuring them</td><td>Your consent, asked through Google's consent form; without it, no ads are shown</td></tr>
                         <tr><td>Processing and restoring in-app purchases</td><td>Performing our agreement with you</td></tr>
                         <tr><td>Preventing fraud and abuse of ads and purchases</td><td>Our legitimate interest</td></tr>
@@ -152,6 +153,10 @@
             <p>The game only shows rewarded ads: you choose to watch one in exchange for an in-game reward. Ads are delivered through Unity LevelPlay, which runs an auction between the ad networks Unity Ads and Pangle (operated by ByteDance) to fill each ad. To pick and measure ads, these services receive your Android advertising ID, device and app information, your approximate location from your IP address, and how you interact with the ad.</p>
             <p>In the EU, EEA, UK and Switzerland, Google's consent form asks for your choice the first time you choose to watch an ad, before anything is sent to an ad network. If you do not consent, or if the game cannot tell which country you are in, it shows no ads and the ad networks are never started.</p>
             <p>Elsewhere, Settings has a "Personalized ads" switch, on by default. Turning it off tells LevelPlay and Unity Ads not to use your data for personalised ads and not to sell or share it; you may still see non-personalised ads. Pangle does not receive this signal, so to limit Pangle you can also reset your advertising ID or opt out of ad personalisation in your Android settings.</p>
+
+            <h3>Install attribution</h3>
+            <p>We advertise the game on other ad networks, such as Unity Ads. To learn which of those ads led to installs and how those players then play, the game uses Tenjin, an install attribution service. When you allow analytics, Tenjin receives your Android advertising ID, the Google Play install referrer (which ad or link you came from), device and app information, your IP address, when you open the game, a few game events (such as finishing the tutorial or the first level), and in-app purchases with Google Play's purchase receipt, so the purchase can be verified. Tenjin tells the ad network whether its ad led to your install.</p>
+            <p>Tenjin is never started in the EU, EEA, UK or Switzerland, if the game cannot tell which country you are in, if you are under 13, or if you have not allowed analytics. Turning analytics off in Settings stops it.</p>
 
             <h2>3. The website</h2>
             <ul>
@@ -167,6 +172,7 @@
             <ul>
                 <li>Google Firebase Analytics (usage statistics and error reports): <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">privacy information</a></li>
                 <li>Unity LevelPlay and Unity Ads (ad mediation and ads): <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity privacy policy</a></li>
+                <li>Tenjin (install attribution): <a href="https://tenjin.com/privacy/" target="_blank" rel="noopener noreferrer">Tenjin privacy policy</a></li>
                 <li>Pangle, by ByteDance (ads): <a href="https://www.pangleglobal.com/privacy/enduser-en" target="_blank" rel="noopener noreferrer">Pangle end-user privacy policy</a></li>
                 <li>Google (the ad consent form in the EU, EEA, UK and Switzerland, through the Google Mobile Ads SDK): <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses data from apps</a></li>
                 <li>Google Play (downloads, payments). The game connects to Google Play when it starts, so it can show prices and finish purchases, and Google Play's billing component also sends Google diagnostic information about these requests: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy policy</a></li>
@@ -187,7 +193,7 @@
 
             <h2>6. Your choices and rights</h2>
             <ul>
-                <li><strong>Change your consent</strong> for analytics at any time in the game's Settings. Where the law requires it, Settings also has an "Ad privacy choices" button to change your ad consent; elsewhere it has the "Personalized ads" switch.</li>
+                <li><strong>Change your consent</strong> for analytics, which also covers install attribution, at any time in the game's Settings. Where the law requires it, Settings also has an "Ad privacy choices" button to change your ad consent; elsewhere it has the "Personalized ads" switch.</li>
                 <li><strong>Reset your advertising ID</strong> or opt out of personalised ads in your Android settings.</li>
                 <li><strong>Leave the Warden's List</strong> with the unsubscribe link in any email.</li>
             </ul>
@@ -196,7 +202,7 @@
             <p>You can also complain to the data protection authority in your country, for example the Autoriteit Persoonsgegevens in the Netherlands or the AEPD in Spain.</p>
 
             <h2>7. Children</h2>
-            <p>The game is not directed at children under 13. When the game first starts, we ask you to confirm that you are 13 or older, or to tell us you are under 13. If you indicate you are under 13, the game shows no ads and collects no analytics; only Google Play's billing diagnostics described in section 4 are still sent, so purchases keep working. If you believe a child under 13 has provided us with personal data, contact us and we will delete it.</p>
+            <p>The game is not directed at children under 13. When the game first starts, we ask you to confirm that you are 13 or older, or to tell us you are under 13. If you indicate you are under 13, the game shows no ads, collects no analytics and uses no install attribution; only Google Play's billing diagnostics described in section 4 are still sent, so purchases keep working. If you believe a child under 13 has provided us with personal data, contact us and we will delete it.</p>
 
             <h2>8. Security</h2>
             <p>All data the game and website send is encrypted in transit (HTTPS/TLS). Our providers store data on secured infrastructure.</p>
