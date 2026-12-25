@@ -1,4 +1,4 @@
 {
   "closed": { "latest": "0", "minimum": "0" },
-  "production": { "latest": "0.4.22", "minimum": "0.4.22" }
+  "production": { "latest": "0.5.0", "minimum": "0.5.0" }
 }
